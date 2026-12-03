@@ -324,7 +324,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .three-c li:last-child .c { color: var(--rust); }
 .three-c p { margin: 0; font: 400 clamp(17px, 1.6vw, 21px)/1.5 var(--f-body); }
 .ro-foot {
-  display: grid; grid-template-columns: 150px 1fr auto auto; gap: 26px; align-items: center;
+  display: grid; grid-template-columns: 150px auto 1fr; gap: 32px; align-items: center;
   margin-top: 30px; font: 600 12px var(--f-mono); text-transform: uppercase; color: #7a6c58;
   scroll-margin-top: 140px;
 }
@@ -343,14 +343,11 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   content: ""; position: absolute; left: 2px; top: 6px; width: 6px; height: 30px;
   border: 3px solid #9a948a; border-radius: 6px;
 }
-.id-file { margin: 0; }
-.id-file div { display: grid; grid-template-columns: 130px 1fr; gap: 10px; padding: 5px 0; border-bottom: 1px dashed rgba(20,14,10,.25); }
-.id-file div:last-child { border-bottom: 0; }
-.id-file dd { margin: 0; font: 600 15px var(--f-body); text-transform: none; color: var(--ink); letter-spacing: 0; }
 .signoff { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .signoff span { white-space: nowrap; }
 .sig { width: 130px; height: auto; transform: rotate(-6deg); border-bottom: 1px solid #7a6c58; padding: 0 18px 6px 4px; opacity: .9; mix-blend-mode: multiply; }
 .stamp {
+  justify-self: end;
   font: 400 22px/1 var(--f-display); text-align: center; color: var(--red);
   border: 4px double var(--red); padding: 10px 14px; border-radius: 8px;
   transform: rotate(-12deg); opacity: .85; mix-blend-mode: multiply;
@@ -413,10 +410,8 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   .three-c li { grid-template-columns: 1fr; gap: 8px; }
   .signup { flex-direction: column; }
   .signup .btn { justify-content: center; }
-  .ro-foot { grid-template-columns: 110px 1fr; gap: 20px 18px; }
-  .id-file div { grid-template-columns: 1fr; gap: 0; }
-  .signoff { grid-column: 1 / 2; }
-  .stamp { justify-self: end; }
+  .ro-foot { grid-template-columns: 110px 1fr; gap: 22px 18px; }
+  .stamp { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -427,8 +422,3 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 section[id] { scroll-margin-top: 72px; }
 h1, h2 { text-wrap: balance; }
 
-@media (min-width: 561px) and (max-width: 900px) {
-  .ro-foot { grid-template-columns: 140px 1fr; }
-  .signoff { grid-column: 1 / 2; }
-  .stamp { justify-self: end; }
-}
