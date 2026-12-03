@@ -127,13 +127,6 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   text-transform: uppercase; letter-spacing: -.005em;
 }
 .h-line:nth-child(2) { color: var(--rust); }
-.h-script {
-  font: 400 clamp(30px, 4.2vw, 58px)/1.1 var(--f-script);
-  color: var(--cream);
-  transform: rotate(-4deg); transform-origin: left;
-  margin: 10px 0 0 clamp(8px, 3vw, 48px);
-  text-shadow: 2px 2px 0 var(--red);
-}
 .lede { max-width: 34em; color: var(--cream-dim); font-size: clamp(17px, 1.4vw, 20px); margin: 30px 0 34px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 22px; }
 

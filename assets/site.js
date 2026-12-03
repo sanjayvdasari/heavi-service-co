@@ -63,7 +63,7 @@ form.addEventListener("submit", async (e) => {
     });
     if (!res.ok) throw new Error(res.status);
     form.reset();
-    msg.textContent = "You're on the list. The shop dog has been notified. 🐶";
+    msg.textContent = "You're on the list. We'll holler when it drops.";
   } catch {
     msg.textContent = "Something slipped a gear. Try again in a sec.";
   }
