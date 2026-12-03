@@ -84,18 +84,10 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .btn-ghost:hover { --bg: var(--cream); color: var(--ink); }
 .btn-sm { padding: 11px 16px; font-size: 15px; }
 
-/* ---------- logo mark ---------- */
-.mark, .foot-mark { display: inline-flex; flex-direction: column; align-items: flex-start; text-decoration: none; line-height: 1; }
-.mark-script {
-  font: 400 40px/0.9 var(--f-script);
-  color: var(--cream);
-  transform: rotate(-6deg); transform-origin: left bottom;
-  text-shadow: 2px 2px 0 var(--rust);
-}
-.mark-sub {
-  font: 400 12px/1 var(--f-display); letter-spacing: .14em; text-transform: uppercase;
-  color: var(--rust-hot); margin: 2px 0 0 26px;
-}
+/* ---------- logo ---------- */
+.mark { display: inline-block; line-height: 0; transition: transform .2s ease; }
+.mark img { height: 52px; width: auto; filter: drop-shadow(0 3px 6px rgba(0,0,0,.45)); }
+.mark:hover { transform: rotate(-3deg) scale(1.04); }
 
 /* ---------- nav ---------- */
 .nav {
@@ -328,7 +320,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .three-c li:last-child .c { color: var(--rust); }
 .three-c p { margin: 0; font: 400 clamp(17px, 1.6vw, 21px)/1.5 var(--f-body); }
 .ro-foot { display: flex; align-items: center; gap: 18px; margin-top: 26px; font: 600 12px var(--f-mono); text-transform: uppercase; color: #7a6c58; }
-.sig { font: 400 44px/1 var(--f-script); color: #1d3f75; text-transform: none; transform: rotate(-6deg); border-bottom: 1px solid #7a6c58; padding: 0 30px 4px 6px; }
+.sig { width: 130px; height: auto; transform: rotate(-6deg); border-bottom: 1px solid #7a6c58; padding: 0 18px 6px 4px; opacity: .9; mix-blend-mode: multiply; }
 .stamp {
   margin-left: auto;
   font: 400 22px/1 var(--f-display); text-align: center; color: var(--red);
@@ -359,9 +351,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 /* ---------- footer ---------- */
 .foot { padding: 56px var(--gutter) 40px; text-align: center; border-top: 1px dashed color-mix(in srgb, var(--cream) 20%, transparent); }
-.foot-mark { align-items: center; margin-bottom: 14px; }
-.foot-mark .mark-script { font-size: 64px; transform-origin: center; }
-.foot-mark .mark-sub { margin-left: 0; font-size: 15px; }
+.foot-mark { display: block; width: 240px; max-width: 70%; height: auto; margin: 0 auto 22px; transform: rotate(-3deg); filter: drop-shadow(0 10px 20px rgba(0,0,0,.5)); }
 .foot p { margin: 6px 0; color: var(--cream-dim); }
 .foot .fine { font: 400 12px var(--f-mono); color: var(--steel); margin-top: 18px; }
 
@@ -385,8 +375,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
-  .mark-script { font-size: 32px; }
-  .mark-sub { font-size: 10px; margin-left: 20px; }
+  .mark img { height: 44px; }
   .tees { grid-template-columns: 1fr; }
   .who { grid-template-columns: 1fr; }
   .bin { grid-template-columns: 1fr 1fr; grid-auto-rows: 170px; gap: 12px; }
