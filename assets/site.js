@@ -22,7 +22,7 @@ document.querySelectorAll(".tee").forEach((tee) => {
 
 // Fade sections in as you scroll to them.
 const revealTargets = document.querySelectorAll(
-  ".manifesto h2, .who > div, .section-head, .tee, .bin figure, .ro-sheet, .list-inner"
+  ".manifesto h2, .who > div, .section-head, .foreman-art, .foreman-copy, .tee, .bin figure, .ro-sheet, .list-inner"
 );
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver((entries) => {
